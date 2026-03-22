@@ -17,7 +17,8 @@
         "hediet.vscode-drawio",
         "biernew.markdown-mermaid",
         "ms-azuretools.vscode-containers",
-        "angular.ng-template"
+        "angular.ng-template",
+        "bradlc.vscode-tailwindcss"
       ],
       "settings": {
         "editor.formatOnSave": true,
@@ -32,7 +33,9 @@
         "python.analysis.typeCheckingMode": "standard",
         "editor.codeActionsOnSave": {
           "source.organizeImports": "always"
-        }
+        },
+        "css.customData": [".vscode/tailwind.json"],
+        "tailwindCSS.experimental.configFile": "./src/styles.scss"
       }
     }
   },

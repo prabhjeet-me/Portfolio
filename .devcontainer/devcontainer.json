@@ -1,0 +1,40 @@
+{
+  "name": "Portfolio",
+  "image": "mcr.microsoft.com/devcontainers/javascript-node:4-24-trixie",
+  "features": {
+    "ghcr.io/devcontainers/features/github-cli:1": {}
+  },
+  "customizations": {
+    "vscode": {
+      "extensions": [
+        "redhat.vscode-yaml",
+        "mhutchie.git-graph",
+        "eamodio.gitlens",
+        "esbenp.prettier-vscode",
+        "streetsidesoftware.code-spell-checker",
+        "DavidAnson.vscode-markdownlint",
+        "pkief.material-icon-theme",
+        "hediet.vscode-drawio",
+        "biernew.markdown-mermaid",
+        "ms-azuretools.vscode-containers",
+        "angular.ng-template"
+      ],
+      "settings": {
+        "editor.formatOnSave": true,
+        "editor.formatOnPaste": true,
+        "editor.defaultFormatter": "esbenp.prettier-vscode",
+        "workbench.iconTheme": "material-icon-theme",
+        "workbench.editorAssociations": {
+          "*.md": "vscode.markdown.preview.editor"
+        },
+        "explorer.compactFolders": false,
+        "hediet.vscode-drawio.appearance": "automatic",
+        "python.analysis.typeCheckingMode": "standard",
+        "editor.codeActionsOnSave": {
+          "source.organizeImports": "always"
+        }
+      }
+    }
+  },
+  "postCreateCommand": ".devcontainer/scripts/postCreateCommand.sh"
+}
